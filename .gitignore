@@ -1,0 +1,11 @@
+#gmail client
+client_secret_980387023913-hsvuepu042ci4bfia2eo2pcu2ro1ov39.apps.googleusercontent.com.json
+
+client_secret_*.json
+credentials.json
+token.json
+.env
+*.env
+__pycache__/
+*.pyc
+processed_emails.txt

@@ -1,0 +1,5 @@
+[2026-03-30 12:43:42] - Detected: emergency.md - Priority: NORMAL
+[2026-03-30 12:44:04] - Detected: urgent_invoice_test.txt - Priority: HIGH
+[2026-03-30 17:25:49] - Detected: content.md - Priority: NORMAL
+[2026-03-30 17:27:10] - Detected: urgent_invoice_test.txt - Priority: HIGH
+[2026-03-30 19:34:36] - Detected: meeting_notes_client_b.txt - Priority: NORMAL
