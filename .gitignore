@@ -1,0 +1,14 @@
+#gmail client
+client_secret_980387023913-hsvuepu042ci4bfia2eo2pcu2ro1ov39.apps.googleusercontent.com.json
+
+node_modules/
+mcp-servers/gmail-mcp/node_modules/
+*.log
+token.json
+credentials.json
+processed_emails.txt
+processed_items.txt
+processed_whatsapp.txt
+processed_*.txt
+__pycache__/
+*.pyc

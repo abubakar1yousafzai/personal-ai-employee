@@ -1,0 +1,39 @@
+[2026-04-06 14:27:50] LINKEDIN_INFO | LinkedIn Poster started.
+[2026-04-06 14:27:50] LINKEDIN_INFO | Post content loaded (186 chars).
+[2026-04-06 14:28:18] LINKEDIN_INFO | Not logged in. Opening LinkedIn login page...
+[2026-04-06 14:29:19] LINKEDIN_ERROR | Post FAILED — Login timeout (60s). Please run again and log in faster. | status=error | linkedin_post.md NOT deleted
+[2026-04-06 14:29:41] LINKEDIN_INFO | LinkedIn Poster started.
+[2026-04-06 14:29:41] LINKEDIN_INFO | Post content loaded (186 chars).
+[2026-04-06 14:29:54] LINKEDIN_INFO | Not logged in. Opening LinkedIn login page...
+[2026-04-06 14:30:34] LINKEDIN_ERROR | Post FAILED — Target page, context or browser has been closed
+=========================== logs ===========================
+waiting for navigation to "**/feed/**" until 'load'
+============================================================ | status=error | linkedin_post.md NOT deleted
+[2026-04-06 14:31:28] LINKEDIN_INFO | LinkedIn Poster started.
+[2026-04-06 14:31:28] LINKEDIN_INFO | Post content loaded (186 chars).
+[2026-04-06 14:31:41] LINKEDIN_INFO | Not logged in. Opening LinkedIn login page...
+[2026-04-06 14:32:25] LINKEDIN_INFO | Manual login successful.
+[2026-04-06 14:32:25] LINKEDIN_INFO | Navigating to LinkedIn feed...
+[2026-04-06 14:32:35] LINKEDIN_INFO | Clicking 'Start a post' button...
+[2026-04-06 14:32:50] LINKEDIN_ERROR | Post FAILED — Could not find 'Start a post' button. | status=error | linkedin_post.md NOT deleted
+[2026-04-06 17:04:06] LINKEDIN_INFO | LinkedIn Poster started.
+[2026-04-06 17:04:06] LINKEDIN_INFO | Post content loaded (186 chars).
+[2026-04-06 17:04:24] LINKEDIN_INFO | Not logged in. Opening LinkedIn login page...
+[2026-04-06 17:04:43] LINKEDIN_INFO | Manual login successful.
+[2026-04-06 17:04:43] LINKEDIN_INFO | Navigating to LinkedIn feed...
+[2026-04-06 17:04:50] LINKEDIN_INFO | Clicking 'Start a post' button...
+[2026-04-06 17:04:55] LINKEDIN_INFO | Selector not found (Start a post button): button[aria-label="Start a post"]
+[2026-04-06 17:05:00] LINKEDIN_INFO | Selector not found (Start a post button): button.share-box-feed-entry__trigger
+[2026-04-06 17:05:00] LINKEDIN_INFO | Found Start a post button with selector: div.share-box-feed-entry__top-bar button
+[2026-04-06 17:05:03] LINKEDIN_INFO | Waiting for post editor...
+[2026-04-06 17:05:03] LINKEDIN_INFO | Found post editor with selector: div.ql-editor[contenteditable="true"]
+[2026-04-06 17:05:03] LINKEDIN_INFO | Typing post content...
+[2026-04-06 17:05:11] LINKEDIN_INFO | Clicking 'Post' button...
+[2026-04-06 17:05:11] LINKEDIN_INFO | Found Post button with selector: button.share-actions__primary-action
+[2026-04-06 17:05:12] LINKEDIN_INFO | Waiting for post confirmation...
+[2026-04-06 17:05:27] LINKEDIN_INFO | Selector not found (post confirmation (feed reload)): button[aria-label="Start a post"]
+[2026-04-06 17:05:42] LINKEDIN_INFO | Selector not found (post confirmation (feed reload)): button.share-box-feed-entry__trigger
+[2026-04-06 17:05:42] LINKEDIN_INFO | Found post confirmation (feed reload) with selector: div.share-box-feed-entry__top-bar button
+[2026-04-06 17:05:42] LINKEDIN_SUCCESS | Post published successfully! | status=success
+[2026-04-06 17:05:42] LINKEDIN_INFO | Moved linkedin_post.md → Done/linkedin_post_20260406_170542.md
+[2026-04-06 17:05:42] LINKEDIN_INFO | Created new empty linkedin_post.md for next post.

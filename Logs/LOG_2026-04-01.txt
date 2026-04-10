@@ -1,0 +1,67 @@
+[2026-04-01 11:48:05] - EMAIL: Re: Opportunity for an Experienced Developer - From: Lucas Bennett <lucas.bennett04@outlook.com> - Priority: NORMAL
+[2026-04-01 11:48:06] - EMAIL: New Zoom Sign-in Detected - From: Zoom <no-reply@zoom.us> - Priority: NORMAL
+[2026-04-01 11:48:06] - EMAIL: 🚀 Explore Qdrant 1.17 Updates! - From: Neil Kanungo <community@qdrant.io> - Priority: NORMAL
+[2026-04-01 11:48:06] - EMAIL: Action Required: Verify Your Internship Application (ID: APP-56888824095) - From: The Developers Arena <hr@thedevelopersarena.com> - Priority: NORMAL
+[2026-04-01 11:48:06] - EMAIL: n8n.cloud’s access to your Google Account data will expire soon - From: Google <no-reply@accounts.google.com> - Priority: NORMAL
+[2026-04-01 11:48:07] - EMAIL: Your n8n trial has ended - From: Max from n8n <onboarding@info.n8n.io> - Priority: NORMAL
+[2026-04-01 11:48:07] - EMAIL: [Action Advised] Review Google Cloud credential security best practices - From: Google Cloud <CloudPlatform-noreply@google.com> - Priority: NORMAL
+[2026-04-01 11:48:07] - EMAIL: Your new API token - From: Atlassian <noreply+8eec852@id.atlassian.com> - Priority: NORMAL
+[2026-04-01 11:48:07] - EMAIL: Re: [abubakar1yousafzai/Physical-AI-Humanoid-Robotics-TextBook] feat(ui): implement enhanced neon loading state animation (PR #21) - From: "vercel[bot]" <notifications@github.com> - Priority: NORMAL
+[2026-04-01 11:48:08] - EMAIL: Re: [abubakar1yousafzai/Physical-AI-Humanoid-Robotics-TextBook] refactor(project): restructure project and implement user auth (PR #20) - From: "vercel[bot]" <notifications@github.com> - Priority: NORMAL
+[2026-04-01 11:48:08] - EMAIL: New login to your Hugging Face account - From: huggingface <website@huggingface.co> - Priority: NORMAL
+[2026-04-01 11:48:08] - EMAIL: Re: [abubakar1yousafzai/Physical-AI-Humanoid-Robotics-TextBook] feat(auth): implement comprehensive user authentication and profile m… (PR #19) - From: "vercel[bot]" <notifications@github.com> - Priority: NORMAL
+[2026-04-01 11:48:09] - EMAIL: Re: [abubakar1yousafzai/Physical-AI-Humanoid-Robotics-TextBook] feat(project): update docusaurus footer and add deployment files (PR #18) - From: "vercel[bot]" <notifications@github.com> - Priority: NORMAL
+[2026-04-01 11:48:09] - EMAIL: Re: [abubakar1yousafzai/Physical-AI-Humanoid-Robotics-TextBook] chore(docusaurus): update repository and social links in config (PR #17) - From: "vercel[bot]" <notifications@github.com> - Priority: NORMAL
+[2026-04-01 11:48:09] - EMAIL: Re: [abubakar1yousafzai/Physical-AI-Humanoid-Robotics-TextBook] feat(project): update specifications, history records, and docusaurus… (PR #16) - From: "vercel[bot]" <notifications@github.com> - Priority: NORMAL
+[2026-04-01 11:48:09] - EMAIL: Re: [abubakar1yousafzai/Physical-AI-Humanoid-Robotics-TextBook] 009 landing page theme updates (PR #15) - From: "vercel[bot]" <notifications@github.com> - Priority: NORMAL
+[2026-04-01 11:48:10] - EMAIL: Re: [abubakar1yousafzai/Physical-AI-Humanoid-Robotics-TextBook] 007 chat UI update (PR #14) - From: "vercel[bot]" <notifications@github.com> - Priority: NORMAL
+[2026-04-01 11:48:10] - EMAIL: Re: [abubakar1yousafzai/Physical-AI-Humanoid-Robotics-TextBook] fix(backend): Add CORS middleware for frontend communication & chore(… (PR #13) - From: "vercel[bot]" <notifications@github.com> - Priority: NORMAL
+[2026-04-01 11:48:10] - EMAIL: Re: [abubakar1yousafzai/Physical-AI-Humanoid-Robotics-TextBook] feat(UI): add chat widget integration for RAG chatbot (PR #12) - From: "vercel[bot]" <notifications@github.com> - Priority: NORMAL
+[2026-04-01 11:48:10] - EMAIL: Re: [abubakar1yousafzai/Physical-AI-Humanoid-Robotics-TextBook] refactor(backend): configure database connection pooling (PR #11) - From: "vercel[bot]" <notifications@github.com> - Priority: NORMAL
+[2026-04-01 11:48:11] - EMAIL: Re: [abubakar1yousafzai/Physical-AI-Humanoid-Robotics-TextBook] feat(api): update chat endpoint to use database dependency (PR #10) - From: "vercel[bot]" <notifications@github.com> - Priority: NORMAL
+[2026-04-01 11:48:11] - EMAIL: Re: [abubakar1yousafzai/Physical-AI-Humanoid-Robotics-TextBook] feat(backend): implement persistent chat history with Neon Postgres (PR #9) - From: "vercel[bot]" <notifications@github.com> - Priority: NORMAL
+[2026-04-01 11:48:11] - EMAIL: Re: [abubakar1yousafzai/Physical-AI-Humanoid-Robotics-TextBook] feat(backend): implement RAG chat endpoints and service logic (PR #8) - From: "vercel[bot]" <notifications@github.com> - Priority: NORMAL
+[2026-04-01 11:48:11] - EMAIL: Re: [abubakar1yousafzai/Physical-AI-Humanoid-Robotics-TextBook] feat(backend): implement RAG backend API foundation (PR #7) - From: "vercel[bot]" <notifications@github.com> - Priority: NORMAL
+[2026-04-01 11:48:12] - EMAIL: Re: [abubakar1yousafzai/Physical-AI-Humanoid-Robotics-TextBook] feat(backend, constitution): complete embedding system and update Gem… (PR #6) - From: "vercel[bot]" <notifications@github.com> - Priority: NORMAL
+[2026-04-01 11:48:12] - EMAIL: Welcome to Qdrant Cloud - From: Qdrant Cloud <no-reply@qdrant.io> - Priority: NORMAL
+[2026-04-01 11:48:12] - EMAIL: Re: [abubakar1yousafzai/Physical-AI-Humanoid-Robotics-TextBook] (backend): setup environment and update specs (PR #4) - From: "vercel[bot]" <notifications@github.com> - Priority: NORMAL
+[2026-04-01 11:48:12] - EMAIL: Re: [abubakar1yousafzai/Physical-AI-Humanoid-Robotics-TextBook] chore: remove PAI favicon and ensure no logo in navbar (PR #3) - From: "vercel[bot]" <notifications@github.com> - Priority: NORMAL
+[2026-04-01 11:48:12] - EMAIL: Re: [abubakar1yousafzai/Physical-AI-Humanoid-Robotics-TextBook] chore: remove navbar logo and add custom PAI favicon (PR #2) - From: "vercel[bot]" <notifications@github.com> - Priority: NORMAL
+[2026-04-01 11:48:13] - EMAIL: Your PIAIC payment has been received. - From: PIAIC Notification <notify@piaic.org> - Priority: HIGH
+[2026-04-01 11:48:13] - EMAIL: Don’t let the wrong hire haunt your business - From: LinkedIn Jobs <linkedin@em.linkedin.com> - Priority: NORMAL
+[2026-04-01 11:48:13] - EMAIL: Abu, your profile photo was changed - From: LinkedIn <security-noreply@linkedin.com> - Priority: NORMAL
+[2026-04-01 11:48:13] - EMAIL: You missed messages in Programming Communities - From: Discord <noreply@discord.com> - Priority: NORMAL
+[2026-04-01 11:48:14] - EMAIL: [GitHub] A first-party GitHub OAuth application has been added to your account - From: GitHub <noreply@github.com> - Priority: NORMAL
+[2026-04-01 11:48:14] - EMAIL: New Zoom Sign-in Detected - From: Zoom <no-reply@zoom.us> - Priority: NORMAL
+[2026-04-01 11:48:14] - EMAIL: With templates, you’re already halfway there. - From: "n8n.io" <hello@info.n8n.io> - Priority: NORMAL
+[2026-04-01 11:48:14] - EMAIL: Final Reminder: Submit Your Internship Task & Secure Your Certificate - From: Codveda Technologies <hrteam@codveda.com> - Priority: NORMAL
+[2026-04-01 11:48:14] - EMAIL: Abu, your profile is getting hits - From: LinkedIn <linkedin@e.linkedin.com> - Priority: NORMAL
+[2026-04-01 11:48:15] - EMAIL: Verify your xAI email - From: xAI <noreply@x.ai> - Priority: NORMAL
+[2026-04-01 11:48:15] - EMAIL: New device registration for Remember me - From: LinkedIn <security-noreply@linkedin.com> - Priority: NORMAL
+[2026-04-01 11:48:15] - EMAIL: Complete Your Profile - From: Xeven Solutions <info@xevensolutions.com> - Priority: NORMAL
+[2026-04-01 11:48:15] - EMAIL: “software engineer”: n3xt inc - Software Engineer and more - From: LinkedIn Job Alerts <jobalerts-noreply@linkedin.com> - Priority: NORMAL
+[2026-04-01 11:48:16] - EMAIL: Analyze your site with Site Audit - From: Semrush Team <news@team.semrush.com> - Priority: NORMAL
+[2026-04-01 12:25:15] - EMAIL: urgent invoice payment needed - From: Abubakar <deve.abubakar@gmail.com> - Priority: HIGH
+[2026-04-01 12:25:15] - EMAIL: You may be a fit for Machine Learning Reply GmbH’s Agentic AI Software Engineer role - From: LinkedIn Job Alerts <jobalerts-noreply@linkedin.com> - Priority: NORMAL
+[2026-04-01 12:25:16] - EMAIL: [Action Required] Jump back in to Jira to keep your subscription - From: Atlassian <noreply@po.atlassian.net> - Priority: NORMAL
+[2026-04-01 12:25:16] - EMAIL: Abu, your profile is getting hits - From: LinkedIn Premium <linkedin@em.linkedin.com> - Priority: NORMAL
+[2026-04-01 12:25:16] - EMAIL: aimpty. mentioned you in Xbox FR - From: Discord <noreply@discord.com> - Priority: NORMAL
+[2026-04-01 12:25:16] - EMAIL: You have an invitation - From: Abdul Rehman <invitations@linkedin.com> - Priority: NORMAL
+[2026-04-01 12:25:16] - EMAIL: AI Code Reviews to clear your Jira backlog - From: Atlassian <info@e.atlassian.com> - Priority: NORMAL
+[2026-04-01 12:25:17] - EMAIL: You have an invitation - From: Vijesh Kumar <invitations@linkedin.com> - Priority: NORMAL
+[2026-04-01 12:25:17] - EMAIL: Qdrant March Update - From: Neil Kanungo <community@qdrant.io> - Priority: NORMAL
+[2026-04-01 12:25:17] - EMAIL: The Atlas: Anthropic's Secret Model Just Leaked. Cybersecurity Stocks Crashed. - From: GenAI Works via LinkedIn <newsletters-noreply@linkedin.com> - Priority: NORMAL
+[2026-04-01 12:25:18] - EMAIL: You may be a fit for Meta’s Software Engineer, Product role  - 1 connection - From: LinkedIn Job Alerts <jobalerts-noreply@linkedin.com> - Priority: NORMAL
+[2026-04-01 12:29:18] - EMAIL: urgent invoice payment needed - From: Abubakar <deve.abubakar@gmail.com> - Priority: HIGH
+[2026-04-01 12:47:34] - EMAIL: urgent invoice payment needed test 2 - From: Abubakar <deve.abubakar@gmail.com> - Priority: HIGH
+[2026-04-01 12:47:35] - ORCHESTRATOR: Processed EMAIL_19d480233ab95bc6.md - Type: email - Priority: HIGH
+[2026-04-01 12:50:50] - Detected: urgent_invoice_test.txt - Priority: HIGH
+[2026-04-01 12:50:51] - ORCHESTRATOR: Processed FILE_urgent_invoice_test.txt_20260401_125050.md - Type: file_drop - Priority: HIGH
+[2026-04-01 22:43:41] - EMAIL: Ninja Insights: How CodeNinja Enables Enterprises to Train Their Own Proprietary AI Models - From: "CodeNinja Inc. via LinkedIn" <newsletters-noreply@linkedin.com> - Priority: NORMAL
+[2026-04-01 22:43:41] - EMAIL: See open jobs. - From: LinkedIn <linkedin@em.linkedin.com> - Priority: NORMAL
+[2026-04-01 22:45:42] - EMAIL: urgent payment required test - From: Abubakar <deve.abubakar@gmail.com> - Priority: HIGH
+[2026-04-01 22:45:43] - ORCHESTRATOR: Processed EMAIL_19d4a26598457e20.md - Type: email - Priority: HIGH
+[2026-04-01 22:47:22] - AUTO-REPLY sent to: Abubakar <deve.abubakar@gmail.com>
+[2026-04-01 23:21:10] - EMAIL: urgent payment required test - From: Abubakar <deve.abubakar@gmail.com> - Priority: HIGH
+[2026-04-01 23:21:11] - ORCHESTRATOR: Processed EMAIL_19d4a464acc827dc.md - Type: email - Priority: HIGH
+[2026-04-01 23:22:47] - AUTO-REPLY sent to: Abubakar <deve.abubakar@gmail.com>

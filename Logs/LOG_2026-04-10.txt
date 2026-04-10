@@ -1,0 +1,12 @@
+[2026-04-10 15:28:10] - EMAIL: Arbisoft Next: Small Teams, Big Output: The Hard Choice For Tech Leaders - From: Arbisoft via LinkedIn <newsletters-noreply@linkedin.com> - Priority: NORMAL
+[2026-04-10 15:28:10] - EMAIL: You have an invitation - From: Rubaiya Kamal <invitations@linkedin.com> - Priority: NORMAL
+[2026-04-10 15:28:11] - EMAIL: You may be a fit for LA International’s AI Engineer role  - Actively recruiting - From: LinkedIn Job Alerts <jobalerts-noreply@linkedin.com> - Priority: NORMAL
+[2026-04-10 15:28:11] - EMAIL: You may be a fit for Korn Ferry’s Software Engineer - LLM | Agentic AI role  - Actively recruiting - From: LinkedIn Job Alerts <jobalerts-noreply@linkedin.com> - Priority: NORMAL
+[2026-04-10 15:28:11] - ORCHESTRATOR: Processed EMAIL_19d76e04d4bb3de8.md - Type: email - Priority: NORMAL
+[2026-04-10 15:28:11] - EMAIL: اردو اے آئی کی نئی ویب سائٹ - From: Qaisar Roonjha from Urdu Ai  <urduaiupdates@substack.com> - Priority: NORMAL
+[2026-04-10 15:28:12] - EMAIL: urgent patient information - From: Abubakar <deve.abubakar@gmail.com> - Priority: HIGH
+[2026-04-10 15:28:12] - ORCHESTRATOR: Processed EMAIL_19d769b69256d4a6.md - Type: email - Priority: NORMAL
+[2026-04-10 15:28:12] - ORCHESTRATOR: Processed EMAIL_19d762ae1f468c8f.md - Type: email - Priority: NORMAL
+[2026-04-10 15:28:13] - ORCHESTRATOR: Processed EMAIL_19d75bca8a344e99.md - Type: email - Priority: NORMAL
+[2026-04-10 15:28:15] - ORCHESTRATOR: Processed EMAIL_19d75b7e22030907.md - Type: email - Priority: NORMAL
+[2026-04-10 15:28:15] - ORCHESTRATOR: Processed EMAIL_19d7383a65e9bdf1.md - Type: email - Priority: HIGH

@@ -1,0 +1,8 @@
+[2026-04-09 22:42:43] - EMAIL: TALENTIQ Artificial Intelligence Engineer - From: LinkedIn Job Alerts <jobalerts-noreply@linkedin.com> - Priority: NORMAL
+[2026-04-09 22:42:43] - EMAIL: AlphaOmega Asset Management Solution Software Engineer - Python (F/M) - From: LinkedIn Job Alerts <jobalerts-noreply@linkedin.com> - Priority: NORMAL
+[2026-04-09 22:42:44] - EMAIL: [Action Required] Your Jira subscription will be deactivated due to inactivity soon - From: Atlassian <noreply@po.atlassian.net> - Priority: NORMAL
+[2026-04-09 22:42:44] - EMAIL: Our plan for you - From: Figma <announcements@figma.com> - Priority: NORMAL
+[2026-04-09 22:42:44] - EMAIL: You’ve got a plan. Now let’s put it into action. - From: Coursera <Coursera@m.learn.coursera.org> - Priority: NORMAL
+[2026-04-09 22:42:44] - EMAIL: The Atlas: Anthropic Built an AI Too Dangerous to Release - From: GenAI Works via LinkedIn <newsletters-noreply@linkedin.com> - Priority: NORMAL
+[2026-04-09 22:44:45] - EMAIL: urgent payment - From: Abubakar <deve.abubakar@gmail.com> - Priority: HIGH
+[2026-04-09 22:50:07] - AUTO-REPLY sent to: Abubakar <deve.abubakar@gmail.com>
